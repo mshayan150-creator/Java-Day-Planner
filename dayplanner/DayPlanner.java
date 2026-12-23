@@ -11,7 +11,7 @@ import java.io.PrintWriter;
 
 /**
  * Stores, searches, loads and saves activities using one list and a title index.
- * @author Muhammad Shayan (1384496)
+ * @author Muhammad Shayan ([Redacted])
  * @version 3.0
  */
 public class DayPlanner {

@@ -7,7 +7,7 @@ package dayplanner;
  * time. {@link Time} objects are copied on the way in and out so callers
  * cannot change them behind the activity's back.
  *
- * @author Muhammad Shayan (1384496)
+ * @author Muhammad Shayan ([Redacted])
  * @version 3.0
  */
 public abstract class Activity {

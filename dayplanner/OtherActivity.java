@@ -2,7 +2,7 @@ package dayplanner;
 
 
 /** An activity outside home and school, with a required location.
- * @author Muhammad Shayan (1384496)
+ * @author Muhammad Shayan ([Redacted])
  * @version 3.0
  */
 public class OtherActivity extends Activity {

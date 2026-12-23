@@ -31,7 +31,7 @@ import javax.swing.JTextField;
  * is delegated to {@link DayPlanner}; this class handles display, input
  * conversion and user-facing error messages.
  *
- * @author Muhammad Shayan (1384496)
+ * @author Muhammad Shayan ([Redacted])
  * @version 3.0
  */
 public class DayPlannerGUI {

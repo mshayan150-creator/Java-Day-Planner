@@ -1,7 +1,7 @@
 package dayplanner;
 
 /** An activity at school.
- * @author Muhammad Shayan (1384496)
+ * @author Muhammad Shayan ([Redacted])
  * @version 3.0
  */
 public class SchoolActivity extends Activity {

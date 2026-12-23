@@ -12,7 +12,7 @@ package dayplanner;
  * This class was written from scratch; no code from the textbook's Date
  * classes or the Java API was re-used.
  *
- * @author Muhammad Shayan (1384496)
+ * @author Muhammad Shayan ([Redacted])
  * @version 3.0
  */
 @SuppressWarnings("rawtypes")
